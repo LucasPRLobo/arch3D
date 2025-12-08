@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- Simple House Floorplan -->
+  <!-- Scale: 1 unit = 1 cm, so 100 units = 1 meter -->
+  
+  <!-- Background -->
+  <rect x="0" y="0" width="800" height="600" fill="#f5f5f5"/>
+  
+  <!-- Outer walls - 12m x 8m house -->
+  <rect x="100" y="100" width="600" height="400" 
+        fill="none" stroke="#333" stroke-width="3"/>
+  
+  <!-- Living room / Kitchen divider (partial wall) -->
+  <rect x="100" y="280" width="250" height="15" 
+        fill="none" stroke="#333" stroke-width="2"/>
+  
+  <!-- Bedroom 1 wall (vertical) -->
+  <rect x="400" y="100" width="15" height="200" 
+        fill="none" stroke="#333" stroke-width="2"/>
+  
+  <!-- Bedroom 2 wall (vertical) -->
+  <rect x="550" y="100" width="15" height="200" 
+        fill="none" stroke="#333" stroke-width="2"/>
+  
+  <!-- Bathroom wall (horizontal) -->
+  <rect x="400" y="200" width="300" height="15" 
+        fill="none" stroke="#333" stroke-width="2"/>
+  
+  <!-- Hallway wall -->
+  <rect x="350" y="300" width="15" height="200" 
+        fill="none" stroke="#333" stroke-width="2"/>
+  
+  <!-- Labels (for reference, won't affect parsing) -->
+  <text x="200" y="200" font-size="14" fill="#666">Living Room</text>
+  <text x="200" y="380" font-size="14" fill="#666">Kitchen</text>
+  <text x="450" y="160" font-size="14" fill="#666">Bed 1</text>
+  <text x="600" y="160" font-size="14" fill="#666">Bed 2</text>
+  <text x="500" y="260" font-size="14" fill="#666">Bathroom</text>
+  <text x="450" y="400" font-size="14" fill="#666">Hallway</text>
+</svg>

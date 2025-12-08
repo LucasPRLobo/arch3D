@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="700" viewBox="0 0 700 700">
+  <!-- L-Shaped House Floorplan -->
+  <!-- Using polyline for the L-shape outer boundary -->
+  
+  <!-- Background -->
+  <rect x="0" y="0" width="700" height="700" fill="#f8f9fa"/>
+  
+  <!-- L-Shape outer walls using lines -->
+  <!-- Top horizontal -->
+  <line x1="100" y1="100" x2="600" y2="100" stroke="#1a1a2e" stroke-width="4"/>
+  <!-- Right vertical (short) -->
+  <line x1="600" y1="100" x2="600" y2="350" stroke="#1a1a2e" stroke-width="4"/>
+  <!-- Step horizontal -->
+  <line x1="600" y1="350" x2="400" y2="350" stroke="#1a1a2e" stroke-width="4"/>
+  <!-- Step vertical -->
+  <line x1="400" y1="350" x2="400" y2="600" stroke="#1a1a2e" stroke-width="4"/>
+  <!-- Bottom horizontal -->
+  <line x1="400" y1="600" x2="100" y2="600" stroke="#1a1a2e" stroke-width="4"/>
+  <!-- Left vertical -->
+  <line x1="100" y1="600" x2="100" y2="100" stroke="#1a1a2e" stroke-width="4"/>
+  
+  <!-- Interior walls -->
+  <!-- Main horizontal divider -->
+  <rect x="100" y="300" width="300" height="12" 
+        fill="none" stroke="#1a1a2e" stroke-width="2"/>
+  
+  <!-- Vertical divider in top section -->
+  <rect x="300" y="100" width="12" height="200" 
+        fill="none" stroke="#1a1a2e" stroke-width="2"/>
+  
+  <!-- Bedroom divider -->
+  <rect x="450" y="100" width="12" height="150" 
+        fill="none" stroke="#1a1a2e" stroke-width="2"/>
+  
+  <!-- Bathroom area -->
+  <rect x="200" y="450" width="12" height="150" 
+        fill="none" stroke="#1a1a2e" stroke-width="2"/>
+  <rect x="200" y="450" width="100" height="12" 
+        fill="none" stroke="#1a1a2e" stroke-width="2"/>
+  
+  <!-- Labels -->
+  <text x="150" y="200" font-size="14" fill="#6c757d">Living</text>
+  <text x="380" y="200" font-size="14" fill="#6c757d">Dining</text>
+  <text x="500" y="200" font-size="14" fill="#6c757d">Bed 1</text>
+  <text x="200" y="450" font-size="14" fill="#6c757d">Kitchen</text>
+  <text x="130" y="530" font-size="12" fill="#6c757d">Bath</text>
+  <text x="280" y="530" font-size="14" fill="#6c757d">Garage</text>
+</svg>

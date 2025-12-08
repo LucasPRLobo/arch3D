@@ -1,35 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="500" height="300"
-     viewBox="0 0 500 300"
-     xmlns="http://www.w3.org/2000/svg">
-
-  <rect x="0" y="0" width="500" height="300" fill="white" />
-
-  <!-- Outer walls -->
-  <rect x="50" y="50" width="400" height="200"
-        fill="none"
-        stroke="black"
-        stroke-width="4" />
-
-  <!-- Inner wall splitting two rooms -->
-  <line x1="250" y1="50" x2="250" y2="250"
-        stroke="black"
-        stroke-width="4" />
-
-  <!-- Door between rooms -->
-  <line x1="250" y1="170" x2="250" y2="210"
-        stroke="black"
-        stroke-width="2" />
-
-  <!-- Door to corridor (bottom outer wall) -->
-  <line x1="180" y1="250" x2="220" y2="250"
-        stroke="black"
-        stroke-width="2" />
-
-  <!-- Two windows on the top wall -->
-  <line x1="90"  y1="50" x2="140" y2="50"
-        stroke="blue" stroke-width="3" />
-  <line x1="360" y1="50" x2="410" y2="50"
-        stroke="blue" stroke-width="3" />
-
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="400" viewBox="0 0 500 400">
+  <!-- Background -->
+  <rect x="0" y="0" width="500" height="400" fill="white"/>
+  
+  <!-- Outer boundary (main footprint) -->
+  <rect x="50" y="50" width="400" height="300" 
+        fill="none" stroke="black" stroke-width="2"/>
+  
+  <!-- Interior wall - horizontal divider -->
+  <rect x="50" y="180" width="200" height="20" 
+        fill="none" stroke="black" stroke-width="1"/>
+  
+  <!-- Interior wall - vertical divider -->
+  <rect x="230" y="50" width="20" height="150" 
+        fill="none" stroke="black" stroke-width="1"/>
+  
+  <!-- Another interior wall -->
+  <line x1="300" y1="200" x2="300" y2="350" 
+        stroke="black" stroke-width="2"/>
 </svg>
